@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.data-governance-and-privacy-protection]
+path = 'contracts/data-governance-and-privacy-protection.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.infrastructure-integration-and-optimization]
 path = 'contracts/infrastructure-integration-and-optimization.clar'
 clarity_version = 2
